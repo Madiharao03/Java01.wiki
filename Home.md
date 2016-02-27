@@ -96,8 +96,9 @@ public class java{<br>
       c = "Hello";<br>
    }<br>
 }<br>
-## Potected
+## Potected Acess Modifier
 It is very similar to a private member but it provided one additional benefit that they can be accessed in child classes which are called derived classes.
+
 
 
 
