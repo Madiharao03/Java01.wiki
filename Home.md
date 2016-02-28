@@ -98,6 +98,30 @@ public class java{<br>
 }<br>
 ## Potected Acess Modifier
 It is very similar to a private member but it provided one additional benefit that they can be accessed in child classes which are called derived classes.
+# Assignment
+Public Class WhyJava{<br>
+Int a=12;<br>
+string b="hi";<br>
+boolean c=false;<br>
+WhyJava(string b){<br>
+this.b=b;<br>
+}<br>
+WhyJava(int a,string b){<br>
+this.a=a;<br>
+this.b=b;<br>
+}<br>
+public boolean getC();{<br>
+return c;<br>
+}<br>
+public void setC(boolean true){<br>
+this.c=true;<br>
+}<br>
+public static void main(string[] args){<br>
+WhyJava i=new WhyJava(12, "hello");<br>
+WhyJava j=new WhyJava("nothing");<br>
+system.out.print(i.getA);<br>
+system.out.print(j.getB);<br>
+}<br>
 
 
 
